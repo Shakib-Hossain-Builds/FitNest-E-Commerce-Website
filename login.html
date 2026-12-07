@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitNest - Login / Registration</title>
+    <link rel="icon" type="image/png" href="./Logo01.png">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+<header>
+    <a href="index.html"><img src="./Logo02 (1).png" alt="FitNest Logo" class="logo"></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart <span class="cart-count">0</span></a>
+        <a href="login.html" class="auth-link">Login</a>
+    </nav>
+</header>
+
+<section class="login auth-section">
+    <h2 id="auth-heading">Login to FitNest</h2>
+
+    <form id="login-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" type="email" placeholder="Enter your email" required>
+
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" placeholder="Enter your password" required minlength="6">
+
+        <button type="submit">Login</button>
+    </form>
+
+    <form id="register-form" class="hidden">
+        <label for="register-name">Full Name</label>
+        <input id="register-name" type="text" placeholder="Enter your name" required>
+
+        <label for="register-email">Email</label>
+        <input id="register-email" type="email" placeholder="Enter your email" required>
+
+        <label for="register-password">Password</label>
+        <input id="register-password" type="password" placeholder="Create a password (at least 6 characters)" required minlength="6">
+
+        <label for="confirm-password">Confirm Password</label>
+        <input id="confirm-password" type="password" placeholder="Confirm your password" required minlength="6">
+
+        <button type="submit">Create Account</button>
+    </form>
+
+    <p class="auth-switch" id="auth-switch">
+        Don't have an account? <button type="button" class="text-button" id="show-register">Register</button>
+    </p>
+    <p id="auth-message" class="form-message" aria-live="polite"></p>
+    <button type="button" id="logout-button" class="secondary-button hidden">Logout</button>
+</section>
+
+<footer><p>Copyright © 2026 FitNest</p></footer>
+</body>
+</html>
